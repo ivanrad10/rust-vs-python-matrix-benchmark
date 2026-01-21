@@ -1,0 +1,27 @@
+# Rust
+rust/target/
+rust/Cargo.lock
+
+# Python
+python/venv/
+python/__pycache__/
+python/*.pyc
+python/*.pyo
+python/*.egg-info/
+python/.eggs/
+python/dist/
+python/build/
+
+# Benchmark results (optional - remove if you want to track them)
+*.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
